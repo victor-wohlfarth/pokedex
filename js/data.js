@@ -91,8 +91,8 @@ function getFrenchName(names) {
  * @returns {string}
  */
 function getImage(sprites) {
-  
-  
+
+  return sprites.other['official-artwork'].front_default;
 }
 
 // ---------- ★★ Une fonction par champ, puis l'assemblage ----------
