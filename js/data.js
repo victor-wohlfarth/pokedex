@@ -39,7 +39,10 @@ const STAT_LABELS = {
  * @returns {string}
  */
 function formatNumber(id) {
-  // TODO ★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « formatNumber ».
+
+  if (id < 10) return `00${id}`;
+  else if (id < 100) return  `0${id}`;
+  else return `${id}`;
 }
 
 /**
@@ -61,7 +64,9 @@ function formatNumber(id) {
  * @returns {string}
  */
 function getFrenchName(names) {
-  // TODO ★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « getFrenchName ».
+
+  const noms = names.find((nom) => nom.language === 'fr').name;
+  return `${noms}`;
 }
 
 /**
@@ -86,7 +91,8 @@ function getFrenchName(names) {
  * @returns {string}
  */
 function getImage(sprites) {
-  // TODO ★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « getImage ».
+  
+  
 }
 
 // ---------- ★★ Une fonction par champ, puis l'assemblage ----------
